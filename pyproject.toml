@@ -1,0 +1,35 @@
+[project]
+name = "models"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+
+dependencies = [
+    "google-generativeai>=0.8.5",
+    "langchain>=0.3.27",
+    "langchain-anthropic>=0.3.22",
+    "langchain-core>=0.3.79",
+    "langchain-google-genai>=2.0.10",
+    "langchain-groq>=0.3.8",
+    "langchain-huggingface>=0.3.1",
+    "langchain-openai>=0.3.35",
+    "numpy>=2.3.4",
+    "openai>=2.7.1",
+    "python-dotenv>=1.2.1",
+    "scikit-learn>=1.7.2",
+    "sentence-transformers>=3.0.1",
+    "transformers>=4.47.0",
+    "streamlit>=1.51.0",
+    "pydantic[email]>=2.12.4",
+    "hf-xet>=1.2.0",
+    "voyageai>=0.3.5",
+    "langchain-voyageai>=0.2.0",
+    "grandalf>=0.8",
+    "langchain-community>=0.3.31",
+    "pypdf>=6.2.0",
+    "requests>=2.32.5",
+    "beautifulsoup4>=4.14.2",
+    "langchain-ollama>=0.3.10",
+    "langchain-experimental>=0.3.4",
+]
